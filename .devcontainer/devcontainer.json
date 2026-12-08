@@ -1,0 +1,22 @@
+{
+    "name": "Extraordinario Laravel",
+    "dockerComposeFile": "../docker-compose.yml",
+    "service": "app",
+    "workspaceFolder": "/var/www/html",
+    "shutdownAction": "stopCompose",
+    "forwardPorts": [
+        8000,
+        5173
+    ],
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "devsense.composer-php-vscode",
+                "bmewburn.vscode-intelephense-client",
+                "laravel.vscode-laravel",
+                "devsense.phptools-vscode",
+                "devsense.profiler-php-vscode"
+            ]
+        }
+    }
+}
